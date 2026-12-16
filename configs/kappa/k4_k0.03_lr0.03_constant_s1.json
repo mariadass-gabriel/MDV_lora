@@ -1,0 +1,17 @@
+{
+ "name": "k4_k0.03_lr0.03_constant_s1",
+ "method": "d",
+ "hp": {
+  "kappa": 0.03,
+  "lr": 0.03,
+  "h0": 0.0003,
+  "theta_mode": "const_layer"
+ },
+ "schedule": "cosine",
+ "task": "obqa",
+ "seed": 1,
+ "out": "results/kappa",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8
+}

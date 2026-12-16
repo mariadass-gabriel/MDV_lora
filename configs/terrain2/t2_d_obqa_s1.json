@@ -1,0 +1,23 @@
+{
+ "name": "t2_d_obqa_s1",
+ "method": "d",
+ "hp": {
+  "kappa": 1.0,
+  "lr": 0.01,
+  "h0": 0.0003
+ },
+ "schedule": "cosine",
+ "task": "obqa",
+ "seed": 1,
+ "eval": "tasks",
+ "eval_tasks": [
+  "obqa",
+  "boolq",
+  "winogrande_s"
+ ],
+ "save_fisher": true,
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "out": "results/terrain2"
+}

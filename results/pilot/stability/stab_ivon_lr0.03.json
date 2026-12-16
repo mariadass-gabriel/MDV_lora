@@ -1,0 +1,38 @@
+{
+ "cfg": {
+  "name": "stab_ivon_lr0.03",
+  "method": "ivon",
+  "seed": 900,
+  "n_train": 200,
+  "epochs": 1,
+  "bs": 8,
+  "max_steps": 25,
+  "eval": "map",
+  "out": "results/pilot/stability",
+  "hp": {
+   "lr": 0.03
+  }
+ },
+ "train": {
+  "layer_stats": null,
+  "total_steps": 25,
+  "nan": true,
+  "final_loss": NaN,
+  "step_time_median": null,
+  "train_time": 0.7613177299499512,
+  "peak_mem": {
+   "rss": 1.57630464,
+   "mps": 3.182133248
+  },
+  "n_grads": 200,
+  "theta_stats": [],
+  "loss_curve": [
+   1.68902587890625,
+   3.385010242462158,
+   1.6809730529785156,
+   NaN
+  ]
+ },
+ "status": "nan",
+ "wall_time": 2.6756041049957275
+}

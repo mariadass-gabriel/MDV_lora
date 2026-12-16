@@ -1,0 +1,30 @@
+pilot_adamw    step=0.189s train=24s loss=0.008 mem(rss/mps)=1.8/4.6Go T_map=5.19 eval=12s wall=125s
+   map: nll=0.946 acc=0.624 ece=0.100 auroc=0.663 aurc_wc=0.256 aurc_ms=0.258 nll_shift=1.100 q4=0.947
+   laplace: nu=0.1 nll=0.941 auroc=0.662 aurc_wc=0.247 s2=0.0001 fisher_t=7.1s
+pilot_adapt    step=0.189s train=24s loss=0.002 mem(rss/mps)=1.8/4.7Go T_map=4.36 eval=69s wall=97s
+   map: nll=1.031 acc=0.588 ece=0.081 auroc=0.735 aurc_wc=0.295 aurc_ms=0.291 nll_shift=1.184 q4=1.031
+   lin: nll=1.027 acc=0.584 ece=0.092 auroc=0.727 aurc_wc=0.290 aurc_ms=0.290 nll_shift=1.183 q4=1.028 s2=1e-07 T_lin=4.36
+   theta/c final: p05=0.900 p50=0.900 p95=0.900 hors[0.1,0.9]=0.00 
+pilot_d        step=0.250s train=32s loss=0.002 mem(rss/mps)=1.8/4.6Go T_map=5.19 eval=69s wall=104s
+   map: nll=1.026 acc=0.580 ece=0.097 auroc=0.708 aurc_wc=0.290 aurc_ms=0.297 nll_shift=1.151 q4=1.024
+   lin: nll=1.013 acc=0.560 ece=0.078 auroc=0.695 aurc_wc=0.278 aurc_ms=0.289 nll_shift=1.172 q4=1.012 s2=1e-06 T_lin=4.36
+   theta/c final: p05=0.708 p50=0.778 p95=0.780 hors[0.1,0.9]=0.00 frac_clip=0 frac_tensor_cap=0 global_cap=0
+pilot_d_const  step=0.264s train=34s loss=0.004 mem(rss/mps)=1.8/5.7Go T_map=4.00 eval=69s wall=106s
+   map: nll=0.992 acc=0.592 ece=0.092 auroc=0.688 aurc_wc=0.266 aurc_ms=0.269 nll_shift=1.137 q4=0.991
+   lin: nll=0.992 acc=0.592 ece=0.092 auroc=0.688 aurc_wc=0.266 aurc_ms=0.269 nll_shift=1.137 q4=0.991 s2=0 T_lin=4.00
+   theta/c final: p05=0.699 p50=0.777 p95=0.780 hors[0.1,0.9]=0.00 frac_clip=0 frac_tensor_cap=0 global_cap=0
+pilot_d_shuffle step=0.261s train=33s loss=0.005 mem(rss/mps)=1.9/5.8Go T_map=4.36 eval=69s wall=105s
+   map: nll=1.003 acc=0.588 ece=0.097 auroc=0.690 aurc_wc=0.267 aurc_ms=0.273 nll_shift=1.133 q4=1.002
+   lin: nll=1.003 acc=0.588 ece=0.097 auroc=0.690 aurc_wc=0.267 aurc_ms=0.273 nll_shift=1.133 q4=1.002 s2=0 T_lin=4.36
+   theta/c final: p05=0.706 p50=0.777 p95=0.780 hors[0.1,0.9]=0.00 frac_clip=0 frac_tensor_cap=0 global_cap=0
+pilot_diag     step=0.225s train=29s loss=0.002 mem(rss/mps)=1.8/4.7Go T_map=4.76 eval=69s wall=101s
+   map: nll=0.999 acc=0.624 ece=0.090 auroc=0.723 aurc_wc=0.273 aurc_ms=0.278 nll_shift=1.152 q4=0.997
+   lin: nll=1.006 acc=0.588 ece=0.092 auroc=0.710 aurc_wc=0.271 aurc_ms=0.277 nll_shift=1.168 q4=1.007 s2=1e-06 T_lin=4.00
+   theta/c final: p05=0.900 p50=0.900 p95=0.900 hors[0.1,0.9]=0.00 frac_at_cap=1
+pilot_ivon     step=0.191s train=24s loss=1.555 mem(rss/mps)=1.8/5.8Go T_map=8.00 eval=69s wall=96s
+   map: nll=1.386 acc=0.268 ece=0.010 auroc=0.524 aurc_wc=0.733 aurc_ms=0.722 nll_shift=1.387 q4=1.386
+   lin: nll=1.387 acc=0.280 ece=0.018 auroc=0.488 aurc_wc=0.762 aurc_ms=0.742 nll_shift=1.390 q4=1.387 s2=0.1 T_lin=8.00
+pilot_ucbopt   step=0.188s train=24s loss=0.006 mem(rss/mps)=1.8/5.8Go T_map=4.00 eval=69s wall=96s
+   map: nll=0.977 acc=0.616 ece=0.069 auroc=0.696 aurc_wc=0.267 aurc_ms=0.268 nll_shift=1.128 q4=0.979
+   lin: nll=0.973 acc=0.612 ece=0.070 auroc=0.686 aurc_wc=0.251 aurc_ms=0.263 nll_shift=1.130 q4=0.976 s2=1e-06 T_lin=3.67
+   theta/c final: p05=0.075 p50=0.078 p95=0.078 hors[0.1,0.9]=1.00 

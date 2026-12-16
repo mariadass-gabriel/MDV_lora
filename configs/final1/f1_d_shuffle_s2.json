@@ -1,0 +1,17 @@
+{
+ "name": "f1_d_shuffle_s2",
+ "seed": 2,
+ "eval": "full",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "method": "d",
+ "hp": {
+  "kappa": 1.0,
+  "lr": 0.01,
+  "h0": 0.0003,
+  "theta_mode": "shuffle"
+ },
+ "schedule": "cosine",
+ "out": "results/terrain1"
+}

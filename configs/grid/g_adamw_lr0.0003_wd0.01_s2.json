@@ -1,0 +1,14 @@
+{
+ "method": "adamw",
+ "eval": "map",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "hp": {
+  "lr": 0.0003,
+  "wd": 0.01
+ },
+ "name": "g_adamw_lr0.0003_wd0.01_s2",
+ "seed": 2,
+ "out": "results/grid"
+}

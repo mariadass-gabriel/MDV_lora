@@ -1,0 +1,91 @@
+[final1 3/30] f1_ucbopt_s0 93s rc=0
+[final1 4/30] f1_adapt_s0 95s rc=0
+[final1 5/30] f1_diag_s0 99s rc=0
+[final1 6/30] f1_diag_hi_s0 97s rc=0
+[final1 7/30] f1_diag_lo_s0 97s rc=0
+[final1 8/30] f1_d_s0 102s rc=0
+[final1 9/30] f1_d_shuffle_s0 103s rc=0
+[final1 10/30] f1_d_const_s0 104s rc=0
+[final1 13/30] f1_ucbopt_s1 94s rc=0
+[final1 14/30] f1_adapt_s1 96s rc=0
+[final1 15/30] f1_diag_s1 99s rc=0
+[final1 16/30] f1_diag_hi_s1 99s rc=0
+[final1 17/30] f1_diag_lo_s1 99s rc=0
+[final1 18/30] f1_d_s1 106s rc=0
+[final1 19/30] f1_d_shuffle_s1 105s rc=0
+[final1 20/30] f1_d_const_s1 105s rc=0
+[final1 23/30] f1_ucbopt_s2 98s rc=0
+[final1 24/30] f1_adapt_s2 345s rc=0
+[final1 25/30] f1_diag_s2 101s rc=0
+[final1 26/30] f1_diag_hi_s2 104s rc=0
+[final1 27/30] f1_diag_lo_s2 105s rc=0
+[final1 28/30] f1_d_s2 109s rc=0
+[final1 29/30] f1_d_shuffle_s2 111s rc=0
+[final1 30/30] f1_d_const_s2 112s rc=0
+[final1] batch 2676s
+[terrain2 2/18] t2_d_obqa_s0 56s rc=0
+[terrain2 4/18] t2_d_boolq_s0 102s rc=0
+[terrain2 6/18] t2_d_winogrande_s_s0 58s rc=0
+[terrain2 8/18] t2_d_obqa_s1 80s rc=0
+[terrain2 10/18] t2_d_boolq_s1 228s rc=0
+[terrain2 12/18] t2_d_winogrande_s_s1 46s rc=0
+[terrain2 14/18] t2_d_obqa_s2 81s rc=0
+[terrain2 16/18] t2_d_boolq_s2 637s rc=0
+[terrain2 18/18] t2_d_winogrande_s_s2 46s rc=0
+[terrain2] batch 1336s
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<00:43,  6.66it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 1359.71it/s]
+écrit results/terrain2/fusion_s0.json
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  42%|████▏     | 123/290 [00:00<00:00, 1158.95it/s]Loading weights:  82%|████████▏ | 239/290 [00:00<00:00, 1067.49it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 1108.08it/s]
+écrit results/terrain2/fusion_s1.json
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:55,  1.64it/s]Loading weights:  92%|█████████▏| 267/290 [00:00<00:00, 503.60it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 382.49it/s]
+écrit results/terrain2/fusion_s2.json
+[seq 6/75] sq_vartheta_lam0.1_s0 81s rc=0
+[seq 7/75] sq_vartheta_lam1_s0 81s rc=0
+[seq 8/75] sq_vartheta_lam10_s0 81s rc=0
+[seq 9/75] sq_vartheta_lam100_s0 81s rc=0
+[seq 10/75] sq_sqrt_lam0.1_s0 81s rc=0
+[seq 11/75] sq_sqrt_lam1_s0 81s rc=0
+[seq 12/75] sq_sqrt_lam10_s0 82s rc=0
+[seq 13/75] sq_sqrt_lam100_s0 82s rc=0
+[seq 14/75] sq_c_lam0.1_s0 82s rc=0
+[seq 15/75] sq_c_lam1_s0 82s rc=0
+[seq 16/75] sq_c_lam10_s0 82s rc=0
+[seq 17/75] sq_c_lam100_s0 82s rc=0
+[seq 22/75] sq_shuffle_lam0.1_s0 81s rc=0
+[seq 23/75] sq_shuffle_lam1_s0 82s rc=0
+[seq 24/75] sq_shuffle_lam10_s0 81s rc=0
+[seq 25/75] sq_shuffle_lam100_s0 82s rc=0
+[seq 31/75] sq_vartheta_lam0.1_s1 81s rc=0
+[seq 32/75] sq_vartheta_lam1_s1 81s rc=0
+[seq 33/75] sq_vartheta_lam10_s1 81s rc=0
+[seq 34/75] sq_vartheta_lam100_s1 81s rc=0
+[seq 35/75] sq_sqrt_lam0.1_s1 82s rc=0
+[seq 36/75] sq_sqrt_lam1_s1 82s rc=0
+[seq 37/75] sq_sqrt_lam10_s1 82s rc=0
+[seq 38/75] sq_sqrt_lam100_s1 91s rc=0
+[seq 39/75] sq_c_lam0.1_s1 84s rc=0
+[seq 40/75] sq_c_lam1_s1 82s rc=0
+[seq 41/75] sq_c_lam10_s1 81s rc=0
+[seq 42/75] sq_c_lam100_s1 81s rc=0
+[seq 47/75] sq_shuffle_lam0.1_s1 81s rc=0
+[seq 48/75] sq_shuffle_lam1_s1 81s rc=0
+[seq 49/75] sq_shuffle_lam10_s1 81s rc=0
+[seq 50/75] sq_shuffle_lam100_s1 81s rc=0
+[seq 56/75] sq_vartheta_lam0.1_s2 81s rc=0
+[seq 57/75] sq_vartheta_lam1_s2 81s rc=0
+[seq 58/75] sq_vartheta_lam10_s2 81s rc=0
+[seq 59/75] sq_vartheta_lam100_s2 81s rc=0
+[seq 60/75] sq_sqrt_lam0.1_s2 81s rc=0
+[seq 61/75] sq_sqrt_lam1_s2 81s rc=0
+[seq 62/75] sq_sqrt_lam10_s2 81s rc=0
+[seq 63/75] sq_sqrt_lam100_s2 80s rc=0
+[seq 64/75] sq_c_lam0.1_s2 81s rc=0
+[seq 65/75] sq_c_lam1_s2 81s rc=0
+[seq 66/75] sq_c_lam10_s2 81s rc=0
+[seq 67/75] sq_c_lam100_s2 82s rc=0
+[seq 72/75] sq_shuffle_lam0.1_s2 82s rc=0
+[seq 73/75] sq_shuffle_lam1_s2 82s rc=0
+[seq 74/75] sq_shuffle_lam10_s2 82s rc=0
+[seq 75/75] sq_shuffle_lam100_s2 81s rc=0
+[seq] batch 3917s
+CHAINE_TERMINEE

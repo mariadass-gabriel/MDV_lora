@@ -1,0 +1,16 @@
+{
+ "method": "ivon",
+ "eval": "map",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "hp": {
+  "lr": 0.01,
+  "h0": 10.0,
+  "delta": 0.001,
+  "beta2": 0.99
+ },
+ "name": "g_ivon_lr0.01_b20.99_s2",
+ "seed": 2,
+ "out": "results/grid"
+}

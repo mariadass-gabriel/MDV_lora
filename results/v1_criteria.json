@@ -1,0 +1,148 @@
+{
+ "pipeline_stable": {
+  "nan_runs": [],
+  "d_frac_outside": 0.0,
+  "d_step_time": 0.22095799446105957,
+  "comptes": {
+   "grid": {
+    "runs": 216,
+    "nan": 0
+   },
+   "select": {
+    "runs": 24,
+    "nan": 0
+   },
+   "terrain1": {
+    "runs": 30,
+    "nan": 0
+   },
+   "terrain2": {
+    "runs": 18,
+    "nan": 0
+   },
+   "terrain2seq": {
+    "runs": 75,
+    "nan": 0
+   }
+  },
+  "ok": true,
+  "tests": {
+   "returncode": 0,
+   "passed": 40,
+   "failed": 0,
+   "summary": "40 passed, 1 warning in 5.47s"
+  },
+  "heures_v2_05B": 10.9
+ },
+ "signal_gain": {
+  "criteres": {
+   "AURC pire cas": {
+    "D": 0.214282786283814,
+    "sd_D": 0.008880181532129385,
+    "best_baseline": "IVON-LoRA",
+    "baseline": 0.2178791537486439,
+    "sd_baseline": 0.001845321001294793,
+    "ok": false
+   },
+   "AUROC hors domaine": {
+    "D": 0.6902488888888888,
+    "sd_D": 0.026951602164978238,
+    "best_baseline": "AdamW+T",
+    "baseline": 0.7042222222222222,
+    "sd_baseline": 0.017663971282853713,
+    "ok": false
+   },
+   "NLL d\u00e9cal\u00e9": {
+    "D": 1.0714344845877752,
+    "sd_D": 0.04264293355459861,
+    "best_baseline": "IVON-LoRA",
+    "baseline": 1.0017558866076999,
+    "sd_baseline": 0.012460160650048981,
+    "ok": false
+   },
+   "NLL quant. 4 bits": {
+    "D": 0.8711977601051331,
+    "sd_D": 0.024204253065462183,
+    "best_baseline": "IVON-LoRA",
+    "baseline": 0.8988141218821207,
+    "sd_baseline": 0.009786215317557594,
+    "ok": true
+   }
+  },
+  "nll_id_D": 0.8719691634178162,
+  "nll_id_adamw": 0.9010130365689596,
+  "nll_pas_pire": true,
+  "n_criteres_gagnes": 1,
+  "ok_lancement": true,
+  "ok_regle_gain_design": false
+ },
+ "info_theta_terrain1": {
+  "detail": {
+   "d_shuffle:AURC pire cas": {
+    "D": 0.214282786283814,
+    "ablation": 0.21469217923899508,
+    "ok": false
+   },
+   "d_shuffle:AUROC hors domaine": {
+    "D": 0.6902488888888888,
+    "ablation": 0.6890044444444444,
+    "ok": false
+   },
+   "d_shuffle:NLL d\u00e9cal\u00e9": {
+    "D": 1.0714344845877752,
+    "ablation": 1.0708899564213221,
+    "ok": false
+   },
+   "d_shuffle:NLL quant. 4 bits": {
+    "D": 0.8711977601051331,
+    "ablation": 0.8762477238972982,
+    "ok": false
+   },
+   "d_shuffle:NLL OBQA": {
+    "D": 0.8719691634178162,
+    "ablation": 0.8771838148434957,
+    "ok": false
+   },
+   "d_shuffle:ECE OBQA": {
+    "D": 0.06839740275641422,
+    "ablation": 0.07298160952960563,
+    "ok": false
+   },
+   "d_const:AURC pire cas": {
+    "D": 0.214282786283814,
+    "ablation": 0.21492353118263907,
+    "ok": false
+   },
+   "d_const:AUROC hors domaine": {
+    "D": 0.6902488888888888,
+    "ablation": 0.6891200000000001,
+    "ok": false
+   },
+   "d_const:NLL d\u00e9cal\u00e9": {
+    "D": 1.0714344845877752,
+    "ablation": 1.0713059703509014,
+    "ok": false
+   },
+   "d_const:NLL quant. 4 bits": {
+    "D": 0.8711977601051331,
+    "ablation": 0.8762611349423727,
+    "ok": false
+   },
+   "d_const:NLL OBQA": {
+    "D": 0.8719691634178162,
+    "ablation": 0.8771937489509583,
+    "ok": false
+   },
+   "d_const:ECE OBQA": {
+    "D": 0.06839740275641422,
+    "ablation": 0.0741368078307806,
+    "ok": false
+   }
+  },
+  "ok": false
+ },
+ "info_theta_terrain2": {
+  "resume": "fusion : vartheta contre m\u00e9lang\u00e9 : NLL 0.766 vs 0.770 (non), acc 0.586 vs 0.585 (non) ; sqrt contre m\u00e9lang\u00e9 : NLL 0.769 vs 0.770 (non), acc 0.584 vs 0.585 (non) ; s\u00e9quentiel : vartheta contre m\u00e9lang\u00e9 : NLL moyen 0.778 vs 0.778 (non), acc 0.630 vs 0.631 (non), oubli NLL -0.003 vs -0.003 (non), AURC A 0.172 vs 0.172 (non), oubli acc 0.007 vs 0.004 (non) ; sqrt contre m\u00e9lang\u00e9 : NLL moyen 0.779 vs 0.778 (non), acc 0.630 vs 0.631 (non), oubli NLL -0.001 vs -0.003 (non), AURC A 0.172 vs 0.172 (non), oubli acc 0.007 vs 0.004 (non)",
+  "ok": false
+ }
+}

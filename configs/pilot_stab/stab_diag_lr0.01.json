@@ -1,0 +1,1 @@
+{"name": "stab_diag_lr0.01", "method": "diag", "seed": 900, "n_train": 200, "epochs": 1, "bs": 8, "max_steps": 25, "eval": "map", "out": "results/pilot/stability", "hp": {"lr": 0.01}}

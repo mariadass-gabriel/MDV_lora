@@ -1,0 +1,14 @@
+{
+ "method": "diag",
+ "eval": "map",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "hp": {
+  "lr": 0.001,
+  "delta": 0.001
+ },
+ "name": "g_diag_lr0.001_d0.001_s0",
+ "seed": 0,
+ "out": "results/grid"
+}

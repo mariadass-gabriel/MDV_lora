@@ -1,0 +1,10 @@
+[cov 1/9] k4_k0.03_lr0.03_s0 50s rc=0 ['écrit results/kappa_pred/cov/k4_k0.03_lr0.03_s0.json 48s contrôle 0.0']
+[cov 2/9] k4_k0.03_lr0.03_s1 50s rc=0 ['écrit results/kappa_pred/cov/k4_k0.03_lr0.03_s1.json 47s contrôle 0.0']
+[cov 3/9] k4_k0.03_lr0.03_s2 49s rc=0 ['écrit results/kappa_pred/cov/k4_k0.03_lr0.03_s2.json 47s contrôle 0.0']
+[cov 4/9] k4_k0.01_lr0.03_s0 49s rc=0 ['écrit results/kappa_pred/cov/k4_k0.01_lr0.03_s0.json 47s contrôle 0.0']
+[cov 5/9] k4_k0.01_lr0.03_s1 49s rc=0 ['écrit results/kappa_pred/cov/k4_k0.01_lr0.03_s1.json 47s contrôle 0.0']
+[cov 6/9] k4_k0.01_lr0.03_s2 49s rc=0 ['écrit results/kappa_pred/cov/k4_k0.01_lr0.03_s2.json 47s contrôle 0.0']
+[cov 7/9] k4_k0.003_lr0.03_s0 50s rc=0 ['écrit results/kappa_pred/cov/k4_k0.003_lr0.03_s0.json 47s contrôle 0.0']
+[cov 8/9] k4_k0.003_lr0.03_s1 49s rc=0 ['écrit results/kappa_pred/cov/k4_k0.003_lr0.03_s1.json 47s contrôle 0.0']
+[cov 9/9] k4_k0.003_lr0.03_s2 49s rc=0 ['écrit results/kappa_pred/cov/k4_k0.003_lr0.03_s2.json 47s contrôle 0.0']
+COV_TERMINE 446s, 0 échec(s)

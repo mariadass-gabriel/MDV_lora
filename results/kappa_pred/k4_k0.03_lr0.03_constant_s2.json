@@ -1,0 +1,53 @@
+{
+ "name": "k4_k0.03_lr0.03_constant_s2",
+ "cfg": {
+  "name": "k4_k0.03_lr0.03_constant_s2",
+  "method": "d",
+  "hp": {
+   "kappa": 0.03,
+   "lr": 0.03,
+   "h0": 0.0003,
+   "theta_mode": "const_layer"
+  },
+  "schedule": "cosine",
+  "task": "obqa",
+  "seed": 2,
+  "out": "results/kappa",
+  "n_train": 240,
+  "epochs": 4,
+  "bs": 8
+ },
+ "trained_mode": "const_layer",
+ "variants": {
+  "propre": {
+   "s2": 1e-06,
+   "T": 2.593679109302018,
+   "nll_id": 0.8960262537002563,
+   "ece_id": 0.0808276262340819,
+   "acc_id": 0.6439999938011169,
+   "nll_shift": 1.0474367539087932,
+   "auroc_ood": 0.6648533333333334,
+   "aurc_maxsoftmax": 0.20297471162725703,
+   "aurc_worstcase": 0.21029537739940724,
+   "theta_sur_c_mediane": 0.4100390374660492,
+   "part_plafonnee": 0.0,
+   "cal_nll": 0.9775620698928833
+  }
+ },
+ "map": {
+  "s2": 0.0,
+  "T": 2.8284271247461885,
+  "nll_id": 0.897373616695404,
+  "ece_id": 0.05977364511220673,
+  "acc_id": 0.6359999775886536,
+  "nll_shift": 1.0444350043932598,
+  "auroc_ood": 0.6684533333333333,
+  "aurc_maxsoftmax": 0.20671350206491165,
+  "aurc_worstcase": 0.2086673243347965
+ },
+ "peak_mem": {
+  "rss": 0.834256896,
+  "mps": 11.19428608
+ },
+ "wall_time": 58.19026303291321
+}

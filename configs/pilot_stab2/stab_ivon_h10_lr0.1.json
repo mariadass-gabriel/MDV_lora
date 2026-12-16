@@ -1,0 +1,1 @@
+{"name": "stab_ivon_h10_lr0.1", "method": "ivon", "seed": 900, "n_train": 200, "epochs": 1, "bs": 8, "max_steps": 25, "eval": "map", "out": "results/pilot/stability2", "hp": {"lr": 0.1, "h0": 10.0}}

@@ -1,0 +1,52 @@
+{
+ "name": "f1_d_s0",
+ "cfg": {
+  "name": "f1_d_s0",
+  "seed": 0,
+  "eval": "full",
+  "n_train": 240,
+  "epochs": 4,
+  "bs": 8,
+  "method": "d",
+  "hp": {
+   "kappa": 1.0,
+   "lr": 0.01,
+   "h0": 0.0003
+  },
+  "schedule": "cosine",
+  "out": "results/terrain1"
+ },
+ "trained_mode": "real",
+ "variants": {
+  "appris": {
+   "s2": 1e-06,
+   "T": 1.9999999999999993,
+   "nll_id": 0.8677363395690918,
+   "ece_id": 0.07271025302554945,
+   "acc_id": 0.6480000019073486,
+   "nll_shift": 1.1165159543355305,
+   "auroc_ood": 0.6792533333333333,
+   "aurc_maxsoftmax": 0.21234102779425781,
+   "aurc_worstcase": 0.22394841337995017,
+   "theta_sur_c_mediane": 0.8539276719093323,
+   "part_plafonnee": 0.0,
+   "cal_nll": 0.9409059882164001
+  }
+ },
+ "map": {
+  "s2": 0.0,
+  "T": 2.378414230005441,
+  "nll_id": 0.8685301542282104,
+  "ece_id": 0.060345130458294816,
+  "acc_id": 0.671999990940094,
+  "nll_shift": 1.1085319717725117,
+  "auroc_ood": 0.6962933333333334,
+  "aurc_maxsoftmax": 0.2119091525767473,
+  "aurc_worstcase": 0.2177685371580037
+ },
+ "peak_mem": {
+  "rss": 0.31121408,
+  "mps": 11.227840512
+ },
+ "wall_time": 59.63088417053223
+}

@@ -1,0 +1,39 @@
+{
+ "assume": {
+  "n_train": 2000,
+  "epochs": 4,
+  "bs": 8,
+  "n_seeds": 3,
+  "mmlu_test_subset": 1000,
+  "val_cal_obqa": 250
+ },
+ "test_sizes": {
+  "obqa": 500,
+  "arc_easy": 2376,
+  "arc_challenge": 1172
+ },
+ "n_eval_terrain1": 5298,
+ "weight_ratio_15B": 3.1246573659087424,
+ "hours": {
+  "terrain1": 4.79,
+  "sensibilite_kappa": 0.76,
+  "terrain2_par_tache": 1.66,
+  "terrain2_fusion": 0.48,
+  "terrain2_sequentiel_lambda_figes": 3.21,
+  "terrain2_sequentiel_lambda_regles": 11.46,
+  "total_05B": 10.9,
+  "modele_15B_extrapole": 3.54
+ },
+ "terrain1_par_run_s": {
+  "adamw": 656,
+  "ivon": 520,
+  "ucbopt": 529,
+  "adapt": 535,
+  "diag": 560,
+  "diag_hi": 559,
+  "diag_lo": 558,
+  "d": 607,
+  "d_shuffle": 609,
+  "d_const": 614
+ }
+}

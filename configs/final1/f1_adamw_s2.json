@@ -1,0 +1,15 @@
+{
+ "name": "f1_adamw_s2",
+ "seed": 2,
+ "eval": "full",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "method": "adamw",
+ "hp": {
+  "lr": 0.0003,
+  "wd": 0.1
+ },
+ "also_laplace": true,
+ "out": "results/terrain1"
+}

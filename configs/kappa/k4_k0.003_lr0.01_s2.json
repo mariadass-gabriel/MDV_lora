@@ -1,0 +1,16 @@
+{
+ "name": "k4_k0.003_lr0.01_s2",
+ "method": "d",
+ "hp": {
+  "kappa": 0.003,
+  "lr": 0.01,
+  "h0": 0.0003
+ },
+ "schedule": "cosine",
+ "task": "obqa",
+ "seed": 2,
+ "out": "results/kappa",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8
+}

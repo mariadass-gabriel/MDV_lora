@@ -1,0 +1,169 @@
+{
+ "detail": {
+  "0.03|melange_tenseur|nll_id": {
+   "ecart": 0.00024179617563883463,
+   "ecart_en_et": 0.007836849608916141,
+   "ok": false,
+   "paires_meilleur": 2,
+   "paires_pire": 1,
+   "diff_max_abs": 0.00042635202407836914,
+   "n": 3
+  },
+  "0.03|melange_tenseur|aurc_maxsoftmax": {
+   "ecart": -8.044083707079801e-05,
+   "ecart_en_et": -0.021288830860302463,
+   "ok": false,
+   "paires_meilleur": 0,
+   "paires_pire": 3,
+   "diff_max_abs": 0.00010917167519228221,
+   "n": 3
+  },
+  "0.03|melange_tenseur|auroc_ood": {
+   "ecart": 0.00024888888888881705,
+   "ecart_en_et": 0.009490560876234486,
+   "ok": false,
+   "paires_meilleur": 3,
+   "paires_pire": 0,
+   "diff_max_abs": 0.0003466666666666063,
+   "n": 3
+  },
+  "0.03|melange_entre|nll_id": {
+   "ecart": -0.0012233257293701172,
+   "ecart_en_et": -0.039649178645865625,
+   "ok": false,
+   "paires_meilleur": 1,
+   "paires_pire": 2,
+   "diff_max_abs": 0.005088686943054199,
+   "n": 3
+  },
+  "0.03|melange_entre|aurc_maxsoftmax": {
+   "ecart": -0.0006132168300587252,
+   "ecart_en_et": -0.13649838090483057,
+   "ok": false,
+   "paires_meilleur": 1,
+   "paires_pire": 2,
+   "diff_max_abs": 0.0014251325398912384,
+   "n": 3
+  },
+  "0.03|melange_entre|auroc_ood": {
+   "ecart": 0.001297777777777694,
+   "ecart_en_et": 0.04906980362382044,
+   "ok": false,
+   "paires_meilleur": 3,
+   "paires_pire": 0,
+   "diff_max_abs": 0.0019199999999999218,
+   "n": 3
+  },
+  "0.01|melange_tenseur|nll_id": {
+   "ecart": 0.00010530153910319011,
+   "ecart_en_et": 0.003894812391914919,
+   "ok": false,
+   "paires_meilleur": 3,
+   "paires_pire": 0,
+   "diff_max_abs": 0.00019174814224243164,
+   "n": 3
+  },
+  "0.01|melange_tenseur|aurc_maxsoftmax": {
+   "ecart": -0.00018895694057532073,
+   "ecart_en_et": -0.033057683191686865,
+   "ok": false,
+   "paires_meilleur": 2,
+   "paires_pire": 1,
+   "diff_max_abs": 0.0008346260658406435,
+   "n": 3
+  },
+  "0.01|melange_tenseur|auroc_ood": {
+   "ecart": 0.00015111111111113887,
+   "ecart_en_et": 0.005646711626174375,
+   "ok": false,
+   "paires_meilleur": 2,
+   "paires_pire": 0,
+   "diff_max_abs": 0.00031999999999998696,
+   "n": 3
+  },
+  "0.01|melange_entre|nll_id": {
+   "ecart": 0.0003841519355773926,
+   "ecart_en_et": 0.014208716527863199,
+   "ok": false,
+   "paires_meilleur": 2,
+   "paires_pire": 1,
+   "diff_max_abs": 0.0006966590881347656,
+   "n": 3
+  },
+  "0.01|melange_entre|aurc_maxsoftmax": {
+   "ecart": -9.858423275480958e-05,
+   "ecart_en_et": -0.018109871427617188,
+   "ok": false,
+   "paires_meilleur": 1,
+   "paires_pire": 2,
+   "diff_max_abs": 0.00041560410350241495,
+   "n": 3
+  },
+  "0.01|melange_entre|auroc_ood": {
+   "ecart": 0.0003644444444443895,
+   "ecart_en_et": 0.013618539804298349,
+   "ok": false,
+   "paires_meilleur": 3,
+   "paires_pire": 0,
+   "diff_max_abs": 0.0005599999999998939,
+   "n": 3
+  },
+  "0.003|melange_tenseur|nll_id": {
+   "ecart": 3.894170125325521e-05,
+   "ecart_en_et": 0.0014613520781605232,
+   "ok": false,
+   "paires_meilleur": 3,
+   "paires_pire": 0,
+   "diff_max_abs": 6.937980651855469e-05,
+   "n": 3
+  },
+  "0.003|melange_tenseur|aurc_maxsoftmax": {
+   "ecart": 3.703771274538026e-05,
+   "ecart_en_et": 0.006370298288658432,
+   "ok": false,
+   "paires_meilleur": 3,
+   "paires_pire": 0,
+   "diff_max_abs": 5.559101184521298e-05,
+   "n": 3
+  },
+  "0.003|melange_tenseur|auroc_ood": {
+   "ecart": 2.666666666661932e-05,
+   "ecart_en_et": 0.0010001148531153861,
+   "ok": false,
+   "paires_meilleur": 2,
+   "paires_pire": 1,
+   "diff_max_abs": 7.999999999996898e-05,
+   "n": 3
+  },
+  "0.003|melange_entre|nll_id": {
+   "ecart": 0.00014360745747884115,
+   "ecart_en_et": 0.005389108582114419,
+   "ok": false,
+   "paires_meilleur": 2,
+   "paires_pire": 1,
+   "diff_max_abs": 0.000258028507232666,
+   "n": 3
+  },
+  "0.003|melange_entre|aurc_maxsoftmax": {
+   "ecart": -0.00011015222595359142,
+   "ecart_en_et": -0.01848412419361629,
+   "ok": false,
+   "paires_meilleur": 1,
+   "paires_pire": 2,
+   "diff_max_abs": 0.00029365716826770805,
+   "n": 3
+  },
+  "0.003|melange_entre|auroc_ood": {
+   "ecart": 0.00023999999999990695,
+   "ecart_en_et": 0.009001384819551811,
+   "ok": false,
+   "paires_meilleur": 3,
+   "paires_pire": 0,
+   "diff_max_abs": 0.00042666666666657527,
+   "n": 3
+  }
+ },
+ "passes": [],
+ "complet": true,
+ "informatif": false
+}

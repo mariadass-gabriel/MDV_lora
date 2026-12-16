@@ -1,0 +1,15 @@
+{
+ "name": "f1_diag_lo_s1",
+ "seed": 1,
+ "eval": "full",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "method": "diag",
+ "hp": {
+  "lr": 0.003,
+  "delta": 0.001,
+  "mode": "cap_lo"
+ },
+ "out": "results/terrain1"
+}

@@ -1,0 +1,101 @@
+[terrain2 1/18] t2_adamw_obqa_s0 50s rc=0
+[terrain2 2/18] t2_d_obqa_s0 56s rc=0
+[terrain2 3/18] t2_adamw_boolq_s0 93s rc=0
+[terrain2 4/18] t2_d_boolq_s0 100s rc=0
+[terrain2 5/18] t2_adamw_winogrande_s_s0 39s rc=0
+[terrain2 6/18] t2_d_winogrande_s_s0 45s rc=0
+[terrain2 7/18] t2_adamw_obqa_s1 47s rc=0
+[terrain2 8/18] t2_d_obqa_s1 56s rc=0
+[terrain2 9/18] t2_adamw_boolq_s1 92s rc=0
+[terrain2 10/18] t2_d_boolq_s1 99s rc=0
+[terrain2 11/18] t2_adamw_winogrande_s_s1 38s rc=0
+[terrain2 12/18] t2_d_winogrande_s_s1 45s rc=0
+[terrain2 13/18] t2_adamw_obqa_s2 49s rc=0
+[terrain2 14/18] t2_d_obqa_s2 56s rc=0
+[terrain2 15/18] t2_adamw_boolq_s2 92s rc=0
+[terrain2 16/18] t2_d_boolq_s2 99s rc=0
+[terrain2 17/18] t2_adamw_winogrande_s_s2 38s rc=0
+[terrain2 18/18] t2_d_winogrande_s_s2 44s rc=0
+[terrain2] batch 1137s
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<00:43,  6.66it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 1375.79it/s]
+écrit results/terrain2/fusion_s0.json
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<03:37,  1.33it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 357.97it/s]
+écrit results/terrain2/fusion_s1.json
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<03:09,  1.53it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 402.66it/s]
+écrit results/terrain2/fusion_s2.json
+[seq 1/75] sq_none_s0 82s rc=0
+[seq 2/75] sq_uniform_lam0.1_s0 82s rc=0
+[seq 3/75] sq_uniform_lam1_s0 81s rc=0
+[seq 4/75] sq_uniform_lam10_s0 82s rc=0
+[seq 5/75] sq_uniform_lam100_s0 82s rc=0
+[seq 6/75] sq_vartheta_lam0.1_s0 82s rc=0
+[seq 7/75] sq_vartheta_lam1_s0 82s rc=0
+[seq 8/75] sq_vartheta_lam10_s0 82s rc=0
+[seq 9/75] sq_vartheta_lam100_s0 82s rc=0
+[seq 10/75] sq_sqrt_lam0.1_s0 82s rc=0
+[seq 11/75] sq_sqrt_lam1_s0 82s rc=0
+[seq 12/75] sq_sqrt_lam10_s0 82s rc=0
+[seq 13/75] sq_sqrt_lam100_s0 82s rc=0
+[seq 14/75] sq_c_lam0.1_s0 83s rc=0
+[seq 15/75] sq_c_lam1_s0 83s rc=0
+[seq 16/75] sq_c_lam10_s0 82s rc=0
+[seq 17/75] sq_c_lam100_s0 81s rc=0
+[seq 18/75] sq_fisher_lam0.1_s0 82s rc=0
+[seq 19/75] sq_fisher_lam1_s0 81s rc=0
+[seq 20/75] sq_fisher_lam10_s0 81s rc=0
+[seq 21/75] sq_fisher_lam100_s0 81s rc=0
+[seq 22/75] sq_shuffle_lam0.1_s0 332s rc=0
+[seq 23/75] sq_shuffle_lam1_s0 88s rc=0
+[seq 24/75] sq_shuffle_lam10_s0 82s rc=0
+[seq 25/75] sq_shuffle_lam100_s0 82s rc=0
+[seq 26/75] sq_none_s1 81s rc=0
+[seq 27/75] sq_uniform_lam0.1_s1 81s rc=0
+[seq 28/75] sq_uniform_lam1_s1 81s rc=0
+[seq 29/75] sq_uniform_lam10_s1 81s rc=0
+[seq 30/75] sq_uniform_lam100_s1 81s rc=0
+[seq 31/75] sq_vartheta_lam0.1_s1 82s rc=0
+[seq 32/75] sq_vartheta_lam1_s1 82s rc=0
+[seq 33/75] sq_vartheta_lam10_s1 81s rc=0
+[seq 34/75] sq_vartheta_lam100_s1 81s rc=0
+[seq 35/75] sq_sqrt_lam0.1_s1 82s rc=0
+[seq 36/75] sq_sqrt_lam1_s1 82s rc=0
+[seq 37/75] sq_sqrt_lam10_s1 81s rc=0
+[seq 38/75] sq_sqrt_lam100_s1 81s rc=0
+[seq 39/75] sq_c_lam0.1_s1 81s rc=0
+[seq 40/75] sq_c_lam1_s1 81s rc=0
+[seq 41/75] sq_c_lam10_s1 81s rc=0
+[seq 42/75] sq_c_lam100_s1 81s rc=0
+[seq 43/75] sq_fisher_lam0.1_s1 81s rc=0
+[seq 44/75] sq_fisher_lam1_s1 82s rc=0
+[seq 45/75] sq_fisher_lam10_s1 82s rc=0
+[seq 46/75] sq_fisher_lam100_s1 82s rc=0
+[seq 47/75] sq_shuffle_lam0.1_s1 82s rc=0
+[seq 48/75] sq_shuffle_lam1_s1 82s rc=0
+[seq 49/75] sq_shuffle_lam10_s1 83s rc=0
+[seq 50/75] sq_shuffle_lam100_s1 82s rc=0
+[seq 51/75] sq_none_s2 81s rc=0
+[seq 52/75] sq_uniform_lam0.1_s2 81s rc=0
+[seq 53/75] sq_uniform_lam1_s2 80s rc=0
+[seq 54/75] sq_uniform_lam10_s2 81s rc=0
+[seq 55/75] sq_uniform_lam100_s2 81s rc=0
+[seq 56/75] sq_vartheta_lam0.1_s2 81s rc=0
+[seq 57/75] sq_vartheta_lam1_s2 81s rc=0
+[seq 58/75] sq_vartheta_lam10_s2 951s rc=0
+[seq 59/75] sq_vartheta_lam100_s2 84s rc=0
+[seq 60/75] sq_sqrt_lam0.1_s2 82s rc=0
+[seq 61/75] sq_sqrt_lam1_s2 81s rc=0
+[seq 62/75] sq_sqrt_lam10_s2 82s rc=0
+[seq 63/75] sq_sqrt_lam100_s2 82s rc=0
+[seq 64/75] sq_c_lam0.1_s2 82s rc=0
+[seq 65/75] sq_c_lam1_s2 84s rc=0
+[seq 66/75] sq_c_lam10_s2 83s rc=0
+[seq 67/75] sq_c_lam100_s2 81s rc=0
+[seq 68/75] sq_fisher_lam0.1_s2 83s rc=0
+[seq 69/75] sq_fisher_lam1_s2 82s rc=0
+[seq 70/75] sq_fisher_lam10_s2 81s rc=0
+[seq 71/75] sq_fisher_lam100_s2 81s rc=0
+[seq 72/75] sq_shuffle_lam0.1_s2 81s rc=0
+[seq 73/75] sq_shuffle_lam1_s2 82s rc=0
+[seq 74/75] sq_shuffle_lam10_s2 82s rc=0
+[seq 75/75] sq_shuffle_lam100_s2 83s rc=0
+[seq] batch 7248s

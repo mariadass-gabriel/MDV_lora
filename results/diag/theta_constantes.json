@@ -1,0 +1,12 @@
+{
+ "ratio_gradient_nul": 0.8555944833404584,
+ "fraction_a_1pct": 0.7245766917864481,
+ "ratio_median": 0.8537730574607849,
+ "part_h_dans_c_mediane": 0.08290024846792221,
+ "part_h_dans_c_p95": 0.14749541381994882,
+ "seeds": [
+  0,
+  1,
+  2
+ ]
+}

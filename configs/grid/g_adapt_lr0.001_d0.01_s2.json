@@ -1,0 +1,14 @@
+{
+ "method": "adapt",
+ "eval": "map",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "hp": {
+  "lr": 0.001,
+  "delta": 0.01
+ },
+ "name": "g_adapt_lr0.001_d0.01_s2",
+ "seed": 2,
+ "out": "results/grid"
+}

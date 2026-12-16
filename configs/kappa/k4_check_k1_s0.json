@@ -1,0 +1,16 @@
+{
+ "method": "d",
+ "schedule": "cosine",
+ "task": "obqa",
+ "epochs": 4,
+ "bs": 8,
+ "out": "results/kappa/smoke",
+ "name": "k4_check_k1_s0",
+ "hp": {
+  "kappa": 1.0,
+  "lr": 0.01,
+  "h0": 0.0003
+ },
+ "seed": 0,
+ "n_train": 240
+}

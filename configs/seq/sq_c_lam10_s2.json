@@ -1,0 +1,26 @@
+{
+ "name": "sq_c_lam10_s2",
+ "method": "d",
+ "hp": {
+  "kappa": 1.0,
+  "lr": 0.01,
+  "h0": 0.0003
+ },
+ "schedule": "cosine",
+ "task": "boolq",
+ "seed": 2,
+ "eval": "tasks",
+ "eval_tasks": [
+  "obqa",
+  "boolq"
+ ],
+ "seq": {
+  "from": "t2_d_obqa_s2",
+  "omega": "c",
+  "lam": 10.0
+ },
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "out": "results/terrain2seq"
+}

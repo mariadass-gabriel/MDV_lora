@@ -1,0 +1,1 @@
+{"seed": 900, "n_train": 24, "epochs": 1, "bs": 8, "out": "results/smoke", "name": "smoke_ivon", "method": "ivon", "hp": {"lr": 0.1}}

@@ -1,0 +1,1 @@
+Pilote 900, réglage s2 à T=1 puis T : écarté car la NLL de val-cal pouvait être pire que MAP+T ; remplacé par s2 à T_MAP puis T (voir DECISIONS.md).

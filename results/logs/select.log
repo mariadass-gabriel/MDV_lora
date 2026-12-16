@@ -1,0 +1,44 @@
+[select 1/3] sel_base_s0 38s rc=0
+[select 2/3] sel_base_s1 37s rc=0
+[select 3/3] sel_base_s2 38s rc=0
+[select] batch 113s
+[select 1/3] sel_courbure_ivon_s0 39s rc=0
+[select 2/3] sel_courbure_ivon_s1 38s rc=0
+[select 3/3] sel_courbure_ivon_s2 40s rc=0
+[select] batch 118s
+courbure -> gardé ivon 1.0480810801188152 vs 0.9724414745966593 +- 0.020314351493483943
+[select 1/3] sel_precision_secant_s0 45s rc=0
+[select 2/3] sel_precision_secant_s1 45s rc=0
+[select 3/3] sel_precision_secant_s2 47s rc=0
+[select] batch 138s
+precision -> gardé secant 0.9724413752555847 vs 0.9724414745966593 +- 0.020314351493483943
+[select 1/3] sel_kappa_facteur_kA3_kB1_s0 37s rc=0
+[select 2/3] sel_kappa_facteur_kA3_kB1_s1 37s rc=0
+[select 3/3] sel_kappa_facteur_kA3_kB1_s2 39s rc=0
+[select] batch 112s
+[select 1/3] sel_kappa_facteur_kA0.333333_kB1_s0 38s rc=0
+[select 2/3] sel_kappa_facteur_kA0.333333_kB1_s1 37s rc=0
+[select 3/3] sel_kappa_facteur_kA0.333333_kB1_s2 38s rc=0
+[select] batch 113s
+[select 1/3] sel_kappa_facteur_kA1_kB3_s0 37s rc=0
+[select 2/3] sel_kappa_facteur_kA1_kB3_s1 37s rc=0
+[select 3/3] sel_kappa_facteur_kA1_kB3_s2 38s rc=0
+[select] batch 112s
+[select 1/3] sel_kappa_facteur_kA1_kB0.333333_s0 37s rc=0
+[select 2/3] sel_kappa_facteur_kA1_kB0.333333_s1 36s rc=0
+[select 3/3] sel_kappa_facteur_kA1_kB0.333333_s2 38s rc=0
+[select] batch 112s
+kappa_facteur -> gardé kA1_kB0.333333 0.972455898920695 vs 0.9724414745966593 +- 0.020314351493483943
+[select 1/3] sel_schedule_linear_s0 37s rc=0
+[select 2/3] sel_schedule_linear_s1 36s rc=0
+[select 3/3] sel_schedule_linear_s2 38s rc=0
+[select] batch 112s
+schedule -> gardé linear 0.9733746846516927 vs 0.9724414745966593 +- 0.020314351493483943
+{
+ "hp": {
+  "kappa": 1.0,
+  "lr": 0.01,
+  "h0": 0.0003
+ },
+ "schedule": "cosine"
+}

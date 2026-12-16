@@ -1,0 +1,15 @@
+{
+ "method": "ucbopt",
+ "eval": "map",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "hp": {
+  "lr": 0.03,
+  "delta": 0.01,
+  "theta": 0.001
+ },
+ "name": "g_ucbopt_lr0.03_d0.01_s1",
+ "seed": 1,
+ "out": "results/grid"
+}

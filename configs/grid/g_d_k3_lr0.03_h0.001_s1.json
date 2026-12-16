@@ -1,0 +1,15 @@
+{
+ "method": "d",
+ "eval": "map",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "hp": {
+  "kappa": 3.0,
+  "lr": 0.03,
+  "h0": 0.001
+ },
+ "name": "g_d_k3_lr0.03_h0.001_s1",
+ "seed": 1,
+ "out": "results/grid"
+}

@@ -1,0 +1,127 @@
+{
+ "name": "k4_k0.01_lr0.03_s1",
+ "kappa": 0.01,
+ "seed": 1,
+ "s2": 1e-06,
+ "T": 3.08442165081588,
+ "controle_nll": {
+  "appris": 0.0,
+  "melange_tenseur": 0.0,
+  "melange_entre": 0.0
+ },
+ "variance": {
+  "melange_tenseur": {
+   "n": 2245,
+   "rapport_median": 1.0294140901712474,
+   "p05": 0.9956701127203108,
+   "p95": 1.0050522286607138,
+   "ecart_max_a_1": 0.04369903580487544
+  },
+  "melange_entre": {
+   "n": 2245,
+   "rapport_median": 1.1100881613460893,
+   "p05": 0.9971647426063848,
+   "p95": 1.0025182506171915,
+   "ecart_max_a_1": 0.11596818735445336
+  }
+ },
+ "tirages_100": {
+  "metriques_appris": {
+   "nll_id": 0.8471133708953857,
+   "aurc_maxsoftmax": 0.21578754104783435,
+   "auroc_ood": 0.7238666666666667
+  },
+  "tv": {
+   "melange_tenseur": {
+    "moyenne": 0.0005866537685506046,
+    "max": 0.0028528645634651184
+   },
+   "melange_entre": {
+    "moyenne": 0.0021216922905296087,
+    "max": 0.009603915736079216
+   },
+   "sans_variance": {
+    "moyenne": 0.02710317261517048,
+    "max": 0.17043985426425934
+   },
+   "autre_graine": {
+    "moyenne": 0.019288914278149605,
+    "max": 0.147160142660141
+   }
+  },
+  "diff_metriques": {
+   "melange_tenseur": {
+    "nll_id": -0.00019174814224243164,
+    "aurc_maxsoftmax": -4.0102234112604496e-06,
+    "auroc_ood": 0.00031999999999998696
+   },
+   "melange_entre": {
+    "nll_id": -0.0006966590881347656,
+    "aurc_maxsoftmax": 0.0002782224368159114,
+    "auroc_ood": 0.0005599999999998939
+   },
+   "sans_variance": {
+    "nll_id": 0.005753934383392334,
+    "aurc_maxsoftmax": -0.0016883384039907134,
+    "auroc_ood": -0.005146666666666633
+   },
+   "autre_graine": {
+    "nll_id": 0.0037326812744140625,
+    "aurc_maxsoftmax": 0.0018214908873373237,
+    "auroc_ood": -0.0007199999999999429
+   }
+  }
+ },
+ "tirages_2000": {
+  "metriques_appris": {
+   "nll_id": 0.842344343662262,
+   "aurc_maxsoftmax": 0.21112116252751922,
+   "auroc_ood": 0.7236533333333331
+  },
+  "tv": {
+   "melange_tenseur": {
+    "moyenne": 0.0005520021077245474,
+    "max": 0.0023685614578425884
+   },
+   "melange_entre": {
+    "moyenne": 0.0019982934463769197,
+    "max": 0.008708527311682701
+   },
+   "sans_variance": {
+    "moyenne": 0.023377614095807076,
+    "max": 0.12105624377727509
+   },
+   "autre_graine": {
+    "moyenne": 0.004289580509066582,
+    "max": 0.03041142225265503
+   }
+  },
+  "diff_metriques": {
+   "melange_tenseur": {
+    "nll_id": -0.0001232624053955078,
+    "aurc_maxsoftmax": 0.0001370002183707364,
+    "auroc_ood": 5.33333333330166e-05
+   },
+   "melange_entre": {
+    "nll_id": -0.0004680156707763672,
+    "aurc_maxsoftmax": 0.00031603412281264176,
+    "auroc_ood": 0.0007199999999997209
+   },
+   "sans_variance": {
+    "nll_id": 0.0009849071502685547,
+    "aurc_maxsoftmax": -0.006354716924305837,
+    "auroc_ood": -0.005360000000000142
+   },
+   "autre_graine": {
+    "nll_id": -0.0004367232322692871,
+    "aurc_maxsoftmax": 0.00041148446326261245,
+    "auroc_ood": -0.002186666666666892
+   }
+  }
+ },
+ "wall_time": 47.08357501029968,
+ "peak_mem": {
+  "rss": 0.673988608,
+  "mps": 11.227840512
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "name": "sel_kappa_facteur_kA1_kB0.333333_s2",
+ "method": "d",
+ "seed": 2,
+ "eval": "map",
+ "hp": {
+  "kappa": 1.0,
+  "lr": 0.01,
+  "h0": 0.0003,
+  "kappa_A": 1.0,
+  "kappa_B": 0.3333333333333333
+ },
+ "schedule": "cosine",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "out": "results/select"
+}

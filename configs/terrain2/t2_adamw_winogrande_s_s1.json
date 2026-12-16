@@ -1,0 +1,21 @@
+{
+ "name": "t2_adamw_winogrande_s_s1",
+ "method": "adamw",
+ "hp": {
+  "lr": 0.0003,
+  "wd": 0.1
+ },
+ "task": "winogrande_s",
+ "seed": 1,
+ "eval": "tasks",
+ "eval_tasks": [
+  "obqa",
+  "boolq",
+  "winogrande_s"
+ ],
+ "save_fisher": true,
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "out": "results/terrain2"
+}

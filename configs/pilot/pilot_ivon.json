@@ -1,0 +1,1 @@
+{"seed": 900, "n_train": 200, "epochs": 5, "bs": 8, "eval": "full", "out": "results/pilot", "name": "pilot_ivon", "method": "ivon", "hp": {"lr": 0.03, "h0": 10.0}}

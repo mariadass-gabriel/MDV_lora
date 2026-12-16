@@ -1,0 +1,16 @@
+{
+ "name": "sel_base_s2",
+ "method": "d",
+ "seed": 2,
+ "eval": "map",
+ "hp": {
+  "kappa": 1.0,
+  "lr": 0.01,
+  "h0": 0.0003
+ },
+ "schedule": "cosine",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "out": "results/select"
+}

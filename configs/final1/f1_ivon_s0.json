@@ -1,0 +1,16 @@
+{
+ "name": "f1_ivon_s0",
+ "seed": 0,
+ "eval": "full",
+ "n_train": 240,
+ "epochs": 4,
+ "bs": 8,
+ "method": "ivon",
+ "hp": {
+  "lr": 0.003,
+  "h0": 10.0,
+  "delta": 0.001,
+  "beta2": 0.99999
+ },
+ "out": "results/terrain1"
+}

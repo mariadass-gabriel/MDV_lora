@@ -1,0 +1,9 @@
+[1/8] pilot_adamw 127s rc=0 ['écrit results/pilot/pilot_adamw.json ok 125s']
+[2/8] pilot_adapt 100s rc=0 ['écrit results/pilot/pilot_adapt.json ok 98s']
+[3/8] pilot_d 107s rc=0 ['écrit results/pilot/pilot_d.json ok 104s']
+[4/8] pilot_d_const 108s rc=0 ['écrit results/pilot/pilot_d_const.json ok 106s']
+[5/8] pilot_d_shuffle 108s rc=0 ['écrit results/pilot/pilot_d_shuffle.json ok 105s']
+[6/8] pilot_diag 103s rc=0 ['écrit results/pilot/pilot_diag.json ok 101s']
+[7/8] pilot_ivon 99s rc=0 ['écrit results/pilot/pilot_ivon.json ok 97s']
+[8/8] pilot_ucbopt 100s rc=0 ['écrit results/pilot/pilot_ucbopt.json ok 97s']
+fini en 852s

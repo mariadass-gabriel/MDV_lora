@@ -1,0 +1,209 @@
+{
+ "detail": {
+  "0.03|melange|nll_id": {
+   "appris": 0.883489986260732,
+   "reference": 0.8756868640581766,
+   "ecart": -0.0078031222025554126,
+   "ecart_en_et": -0.26098327296594415,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.03|melange|aurc_maxsoftmax": {
+   "appris": 0.2145153268957666,
+   "reference": 0.2135729892738444,
+   "ecart": -0.0009423376219221957,
+   "ecart_en_et": -0.15456740862537427,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.03|melange|auroc_ood": {
+   "appris": 0.7028088888888888,
+   "reference": 0.6982222222222223,
+   "ecart": 0.004586666666666517,
+   "ecart_en_et": 0.1637276927881643,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.03|constant|nll_id": {
+   "appris": 0.883489986260732,
+   "reference": 0.8758735060691833,
+   "ecart": -0.007616480191548702,
+   "ecart_en_et": -0.2547408431229865,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.03|constant|aurc_maxsoftmax": {
+   "appris": 0.2145153268957666,
+   "reference": 0.21355678554077306,
+   "ecart": -0.0009585413549935418,
+   "ecart_en_et": -0.14693045550208164,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.03|constant|auroc_ood": {
+   "appris": 0.7028088888888888,
+   "reference": 0.6973866666666666,
+   "ecart": 0.005422222222222217,
+   "ecart_en_et": 0.1935540554278748,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.01|melange|nll_id": {
+   "appris": 0.8797904849052429,
+   "reference": 0.8759178320566813,
+   "ecart": -0.003872652848561642,
+   "ecart_en_et": -0.15424753090879348,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.01|melange|aurc_maxsoftmax": {
+   "appris": 0.21401410044858607,
+   "reference": 0.21265806517222238,
+   "ecart": -0.0013560352763636874,
+   "ecart_en_et": -0.16992746107695672,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.01|melange|auroc_ood": {
+   "appris": 0.7011733333333333,
+   "reference": 0.69624,
+   "ecart": 0.004933333333333345,
+   "ecart_en_et": 0.17584955485243853,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.01|constant|nll_id": {
+   "appris": 0.8797904849052429,
+   "reference": 0.8764591018358866,
+   "ecart": -0.0033313830693563196,
+   "ecart_en_et": -0.13268878803593878,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.01|constant|aurc_maxsoftmax": {
+   "appris": 0.21401410044858607,
+   "reference": 0.21313204232731894,
+   "ecart": -0.0008820581212671263,
+   "ecart_en_et": -0.10985590236843704,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.01|constant|auroc_ood": {
+   "appris": 0.7011733333333333,
+   "reference": 0.6959555555555555,
+   "ecart": 0.005217777777777766,
+   "ecart_en_et": 0.18598862828537105,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.003|melange|nll_id": {
+   "appris": 0.8799116810162863,
+   "reference": 0.876301904519399,
+   "ecart": -0.003609776496887207,
+   "ecart_en_et": -0.14615082452502284,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.003|melange|aurc_maxsoftmax": {
+   "appris": 0.21424581610662385,
+   "reference": 0.2127182412501992,
+   "ecart": -0.0015275748564246572,
+   "ecart_en_et": -0.19275860964902097,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.003|melange|auroc_ood": {
+   "appris": 0.70072,
+   "reference": 0.6955288888888888,
+   "ecart": 0.005191111111111257,
+   "ecart_en_et": 0.18591176796733747,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.003|constant|nll_id": {
+   "appris": 0.8799116810162863,
+   "reference": 0.8770009080568949,
+   "ecart": -0.00291077295939135,
+   "ecart_en_et": -0.11784991907034384,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.003|constant|aurc_maxsoftmax": {
+   "appris": 0.21424581610662385,
+   "reference": 0.2126793310229916,
+   "ecart": -0.0015664850836322464,
+   "ecart_en_et": -0.196468609960389,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  },
+  "0.003|constant|auroc_ood": {
+   "appris": 0.70072,
+   "reference": 0.695422222222222,
+   "ecart": 0.005297777777777957,
+   "ecart_en_et": 0.1897318727885852,
+   "n": [
+    3,
+    3
+   ],
+   "ok": false
+  }
+ },
+ "passes": [],
+ "saturated_kappas": [
+  0.003
+ ],
+ "complet": true,
+ "informatif": false,
+ "informatif_hors_satures": false
+}

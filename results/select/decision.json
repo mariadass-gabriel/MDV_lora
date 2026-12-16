@@ -1,0 +1,156 @@
+{
+ "final": {
+  "hp": {
+   "kappa": 1.0,
+   "lr": 0.01,
+   "h0": 0.0003
+  },
+  "schedule": "cosine"
+ },
+ "log": [
+  {
+   "step": "base",
+   "mean": 0.9724414745966593,
+   "std": 0.020314351493483943,
+   "hp": {
+    "kappa": 1.0,
+    "lr": 0.01,
+    "h0": 0.0003
+   },
+   "schedule": "cosine"
+  },
+  {
+   "step": "courbure",
+   "alt": "ivon",
+   "mean": 1.0480810801188152,
+   "std": 0.0016484519111095136,
+   "n_ok": 3,
+   "hp": {
+    "kappa": 1.0,
+    "lr": 0.01,
+    "h0": 0.0003,
+    "curv": "ivon"
+   },
+   "schedule": "cosine"
+  },
+  {
+   "step": "courbure",
+   "decision": "gard\u00e9",
+   "best_alt": "ivon",
+   "alt_mean": 1.0480810801188152,
+   "cur_mean": 0.9724414745966593,
+   "cur_std": 0.020314351493483943
+  },
+  {
+   "step": "precision",
+   "alt": "secant",
+   "mean": 0.9724413752555847,
+   "std": 0.020314680254443482,
+   "n_ok": 3,
+   "hp": {
+    "kappa": 1.0,
+    "lr": 0.01,
+    "h0": 0.0003,
+    "precision": "secant"
+   },
+   "schedule": "cosine"
+  },
+  {
+   "step": "precision",
+   "decision": "gard\u00e9",
+   "best_alt": "secant",
+   "alt_mean": 0.9724413752555847,
+   "cur_mean": 0.9724414745966593,
+   "cur_std": 0.020314351493483943
+  },
+  {
+   "step": "kappa_facteur",
+   "alt": "kA3_kB1",
+   "mean": 0.9739622473716736,
+   "std": 0.02246669227483805,
+   "n_ok": 3,
+   "hp": {
+    "kappa": 1.0,
+    "lr": 0.01,
+    "h0": 0.0003,
+    "kappa_A": 3.0,
+    "kappa_B": 1.0
+   },
+   "schedule": "cosine"
+  },
+  {
+   "step": "kappa_facteur",
+   "alt": "kA0.333333_kB1",
+   "mean": 0.972855011622111,
+   "std": 0.019171688264935066,
+   "n_ok": 3,
+   "hp": {
+    "kappa": 1.0,
+    "lr": 0.01,
+    "h0": 0.0003,
+    "kappa_A": 0.3333333333333333,
+    "kappa_B": 1.0
+   },
+   "schedule": "cosine"
+  },
+  {
+   "step": "kappa_facteur",
+   "alt": "kA1_kB3",
+   "mean": 0.9760290384292603,
+   "std": 0.02299603721224935,
+   "n_ok": 3,
+   "hp": {
+    "kappa": 1.0,
+    "lr": 0.01,
+    "h0": 0.0003,
+    "kappa_A": 1.0,
+    "kappa_B": 3.0
+   },
+   "schedule": "cosine"
+  },
+  {
+   "step": "kappa_facteur",
+   "alt": "kA1_kB0.333333",
+   "mean": 0.972455898920695,
+   "std": 0.020154539517582507,
+   "n_ok": 3,
+   "hp": {
+    "kappa": 1.0,
+    "lr": 0.01,
+    "h0": 0.0003,
+    "kappa_A": 1.0,
+    "kappa_B": 0.3333333333333333
+   },
+   "schedule": "cosine"
+  },
+  {
+   "step": "kappa_facteur",
+   "decision": "gard\u00e9",
+   "best_alt": "kA1_kB0.333333",
+   "alt_mean": 0.972455898920695,
+   "cur_mean": 0.9724414745966593,
+   "cur_std": 0.020314351493483943
+  },
+  {
+   "step": "schedule",
+   "alt": "linear",
+   "mean": 0.9733746846516927,
+   "std": 0.022339131394671943,
+   "n_ok": 3,
+   "hp": {
+    "kappa": 1.0,
+    "lr": 0.01,
+    "h0": 0.0003
+   },
+   "schedule": "linear"
+  },
+  {
+   "step": "schedule",
+   "decision": "gard\u00e9",
+   "best_alt": "linear",
+   "alt_mean": 0.9733746846516927,
+   "cur_mean": 0.9724414745966593,
+   "cur_std": 0.020314351493483943
+  }
+ ]
+}
